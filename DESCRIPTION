@@ -2,7 +2,7 @@ Package: attdat
 Title: What the Package Does (One Line, Title Case)
 Version: 0.0.0.9000
 Authors@R: 
-    person("Vivi", "Last", , "first.last@example.com", role = c("aut", "cre"))
+    person("Vivien", "Fabry", , "vivien.fabry@gmail.com", role = c("aut", "cre"))
 Description: Explores the attitude dataset collected 2025 in Spain, Poland, Germany and the Netherlands.
 License: MIT + file LICENSE
 Suggests: 
